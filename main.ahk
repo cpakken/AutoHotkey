@@ -84,5 +84,7 @@ Esc::CapsLock
 #+e:: Send "#e"              ; Win+Shift+E → Win+E (Explorer)
 #x:: Send "#a"    ; Win + X → Win + Left (Same as Win + A)
 
+^+w:: WinClose "A" ; Ctrl + Shift + W → Close Active Window
+
 ; Prevent Alt alone from activating menus, but keep chords working
 ~LAlt:: Send "{Blind}{vkE8}"
